@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+chromadb
+sentence-transformers
+llama-cpp-python
+unstructured
+jinja2
+
+# Notes:
+# - Some document loaders (PowerPoint, unstructured) may require additional
+#   system packages or optional Python extras. If you see loader errors,
+#   install the package indicated in the error message.
+# - Heavy model binaries (gguf) and vector DBs are not managed via this file.
